@@ -1,0 +1,4 @@
+#Sat Mar 07 18:35:43 COT 2026
+base.0=E\:\\proyecto\\MetroWave_v3\\MetroWave\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

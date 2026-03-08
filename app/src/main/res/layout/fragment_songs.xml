@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_deep">
+
+    <View android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@drawable/bg_library_glow" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="48dp" android:layout_marginStart="22dp"
+            android:text="music"
+            android:textColor="@color/text_primary" android:textSize="56sp"
+            android:letterSpacing="0.02" android:fontFamily="sans-serif-condensed-light" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="22dp" android:layout_marginBottom="10dp"
+            android:text="your collection"
+            android:textColor="#28FFFFFF" android:textSize="10sp"
+            android:letterSpacing="0.22" android:textAllCaps="true"
+            android:fontFamily="sans-serif-light" />
+
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerSongs"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingEnd="30dp" android:paddingBottom="70dp"
+                android:clipToPadding="false" android:scrollbars="none" />
+
+            <com.metrowave.app.utils.AzBarView
+                android:id="@+id/azBar"
+                android:layout_width="28dp" android:layout_height="match_parent"
+                android:layout_gravity="end" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

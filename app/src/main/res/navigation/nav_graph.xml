@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/artistsFragment">
+
+    <fragment android:id="@+id/artistsFragment"
+        android:name="com.metrowave.app.ui.artist.ArtistsFragment"
+        android:label="Artists">
+        <action android:id="@+id/action_artists_to_artistDetail"
+            app:destination="@id/artistDetailFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/artistDetailFragment"
+        android:name="com.metrowave.app.ui.artist.ArtistDetailFragment"
+        android:label="Artist">
+        <argument android:name="artistName" app:argType="string" />
+    </fragment>
+
+    <fragment android:id="@+id/albumsFragment"
+        android:name="com.metrowave.app.ui.album.AlbumsFragment"
+        android:label="Albums">
+        <action android:id="@+id/action_albums_to_albumDetail"
+            app:destination="@id/albumDetailFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/albumDetailFragment"
+        android:name="com.metrowave.app.ui.album.AlbumDetailFragment"
+        android:label="Album">
+        <argument android:name="albumId" app:argType="long" />
+        <argument android:name="albumTitle" app:argType="string" />
+        <argument android:name="albumArtist" app:argType="string" />
+    </fragment>
+
+</navigation>

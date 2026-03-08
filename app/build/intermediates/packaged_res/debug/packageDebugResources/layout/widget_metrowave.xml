@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_widget"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:padding="10dp">
+    <ImageView android:id="@+id/wAlbumArt"
+        android:layout_width="50dp" android:layout_height="50dp"
+        android:src="@drawable/ic_album_placeholder"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical" android:paddingHorizontal="8dp">
+        <TextView android:id="@+id/wSongTitle"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="MetroWave" android:textColor="#FFF5F5F5" android:textSize="13sp"
+            android:maxLines="1" android:ellipsize="end" />
+        <TextView android:id="@+id/wArtist"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Tap to open" android:textColor="#70FFFFFF" android:textSize="10sp"
+            android:maxLines="1" android:ellipsize="end" />
+    </LinearLayout>
+    <ImageButton android:id="@+id/wBtnPrev"
+        android:layout_width="32dp" android:layout_height="32dp"
+        android:src="@drawable/ic_skip_previous"
+        android:background="@android:color/transparent"
+        android:contentDescription="Previous" />
+    <ImageButton android:id="@+id/wBtnPlayPause"
+        android:layout_width="38dp" android:layout_height="38dp"
+        android:src="@drawable/ic_play"
+        android:background="@android:color/transparent"
+        android:contentDescription="Play" />
+    <ImageButton android:id="@+id/wBtnNext"
+        android:layout_width="32dp" android:layout_height="32dp"
+        android:src="@drawable/ic_skip_next"
+        android:background="@android:color/transparent"
+        android:contentDescription="Next" />
+</LinearLayout>

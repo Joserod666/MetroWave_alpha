@@ -1,0 +1,254 @@
+[
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_widget_metrowave.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\widget_metrowave.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_scanlines.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_scanlines.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_seekbar_progress.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\seekbar_progress.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_fragment_now_playing.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_now_playing.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\mipmap-xhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_ic_skip_previous.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\ic_skip_previous.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_fragment_albums.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_albums.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_ctrl_button_play.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_ctrl_button_play.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_album_thumb.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_album_thumb.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_lastfm_logo.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_lastfm_logo.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_seekbar_thumb.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\seekbar_thumb.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_library_glow.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_library_glow.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\navigation_nav_graph.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_artist_avatar.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_artist_avatar.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_ctrl_button.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_ctrl_button.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_ic_music_note.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\ic_music_note.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_activity_main.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_accent_line.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_accent_line.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_mini_player.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_mini_player.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_ic_repeat.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\ic_repeat.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_glow_circle.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_glow_circle.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\xml_widget_info.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\xml\\widget_info.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_ic_pause.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\ic_pause.xml"
+    },
+    {
+        "merged": "com.metrowave.app-debug-66:/layout_activity_main.xml.flat",
+        "source": "com.metrowave.app-main-68:/layout/activity_main.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_ic_album_placeholder.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\ic_album_placeholder.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_fragment_lastfm.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_lastfm.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\xml_network_security_config.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_seekbar_eq_thumb.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\seekbar_eq_thumb.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_item_artist.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\item_artist.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\mipmap-xxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\xml_metrowave_widget_info.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\xml\\metrowave_widget_info.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_detail_hero_fade.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_detail_hero_fade.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_fragment_equalizer.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_equalizer.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_item_song.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\item_song.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_item_eq_band.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\item_eq_band.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_ic_skip_next.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\ic_skip_next.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_badge_scrobble.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_badge_scrobble.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\mipmap-xxxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_item_scrobble.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\item_scrobble.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\mipmap-xxxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_ic_play.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\ic_play.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_tab_active.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_tab_active.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_fragment_artist_detail.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_artist_detail.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_widget.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_widget.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_item_album.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\item_album.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_ic_shuffle.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\ic_shuffle.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_dot_blue_pulse.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_dot_blue_pulse.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_ic_back.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_dot_accent.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_dot_accent.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_fragment_songs.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_songs.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_fragment_artists.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_artists.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_btn_primary.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_btn_primary.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_seekbar_eq_progress.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\seekbar_eq_progress.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_fragment_album_detail.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_album_detail.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\layout_activity_splash.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_now_playing_overlay.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_now_playing_overlay.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-debug-66:\\drawable_bg_no_artist.xml.flat",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\drawable\\bg_no_artist.xml"
+    }
+]

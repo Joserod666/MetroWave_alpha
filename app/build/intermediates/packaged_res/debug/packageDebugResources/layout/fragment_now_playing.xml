@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_deep">
+
+    <!-- Artist background (blurred) -->
+    <ImageView
+        android:id="@+id/ivArtistBackground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null" />
+
+    <!-- Dark gradient overlay: transparent top → near-black bottom -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_now_playing_overlay" />
+
+    <!-- Page tabs — top (metro style) -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:paddingHorizontal="22dp"
+        android:scrollbars="none"
+        android:fadeScrollbars="true">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="now playing"
+                android:textColor="@color/text_primary" android:textSize="11sp"
+                android:letterSpacing="0.18" android:textAllCaps="true"
+                android:fontFamily="sans-serif-condensed"
+                android:background="@drawable/bg_tab_active"
+                android:paddingBottom="2dp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="  library"
+                android:textColor="#50FFFFFF" android:textSize="11sp"
+                android:letterSpacing="0.18" android:textAllCaps="true"
+                android:fontFamily="sans-serif-condensed" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="  artists"
+                android:textColor="#35FFFFFF" android:textSize="11sp"
+                android:letterSpacing="0.18" android:textAllCaps="true"
+                android:fontFamily="sans-serif-condensed" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="  albums"
+                android:textColor="#25FFFFFF" android:textSize="11sp"
+                android:letterSpacing="0.18" android:textAllCaps="true"
+                android:fontFamily="sans-serif-condensed" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="  eq  last.fm →"
+                android:textColor="#18FFFFFF" android:textSize="11sp"
+                android:letterSpacing="0.18" android:textAllCaps="true"
+                android:fontFamily="sans-serif-condensed" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Main content — bottom anchored -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:paddingHorizontal="22dp"
+        android:paddingBottom="30dp">
+
+        <!-- Scrobble badge -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_badge_scrobble"
+            android:paddingHorizontal="9dp"
+            android:paddingVertical="4dp"
+            android:layout_marginBottom="14dp">
+            <View android:layout_width="5dp" android:layout_height="5dp"
+                android:background="@drawable/bg_dot_blue_pulse" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="scrobbling"
+                android:textColor="#FF4DA8FF" android:textSize="9sp"
+                android:letterSpacing="0.2" android:textAllCaps="true"
+                android:fontFamily="sans-serif-condensed" />
+        </LinearLayout>
+
+        <!-- Song title — big Metro style -->
+        <TextView
+            android:id="@+id/tvSongTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="nothing playing"
+            android:textColor="@color/text_primary"
+            android:textSize="38sp"
+            android:lineSpacingMultiplier="0.92"
+            android:letterSpacing="0.02"
+            android:fontFamily="sans-serif-condensed-light"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <!-- Artist · Album -->
+        <TextView
+            android:id="@+id/tvArtistAlbum"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="20dp"
+            android:text="SWIPE RIGHT TO EXPLORE →"
+            android:textColor="#70FFFFFF"
+            android:textSize="10sp"
+            android:letterSpacing="0.18"
+            android:fontFamily="sans-serif-light"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <!-- Progress row: album thumb + seekbar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <!-- Album art thumbnail -->
+            <ImageView
+                android:id="@+id/ivAlbumThumb"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:scaleType="centerCrop"
+                android:background="@drawable/bg_album_thumb"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="@null" />
+
+            <!-- Seekbar + times -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <SeekBar
+                    android:id="@+id/seekBar"
+                    android:layout_width="match_parent"
+                    android:layout_height="26dp"
+                    android:progressDrawable="@drawable/seekbar_progress"
+                    android:thumb="@drawable/seekbar_thumb"
+                    android:splitTrack="false"
+                    android:max="100"
+                    android:progress="0" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="2dp">
+                    <TextView android:id="@+id/tvCurrentTime"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="0:00"
+                        android:textColor="#45FFFFFF" android:textSize="9sp"
+                        android:fontFamily="sans-serif-condensed" />
+                    <TextView android:id="@+id/tvTotalTime"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0:00"
+                        android:textColor="#45FFFFFF" android:textSize="9sp"
+                        android:fontFamily="sans-serif-condensed" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Controls row: shuffle | prev | play | next | repeat -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Shuffle -->
+            <FrameLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center">
+                <ImageButton android:id="@+id/btnShuffle"
+                    android:layout_width="44dp" android:layout_height="44dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_shuffle"
+                    android:background="@drawable/bg_ctrl_button"
+                    android:alpha="0.4" android:padding="11dp"
+                    android:contentDescription="Shuffle" />
+                <View android:id="@+id/dotShuffle"
+                    android:layout_width="4dp" android:layout_height="4dp"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:layout_marginBottom="-5dp"
+                    android:background="@drawable/bg_dot_accent"
+                    android:visibility="gone" />
+            </FrameLayout>
+
+            <!-- Previous -->
+            <ImageButton android:id="@+id/btnPrevious"
+                android:layout_width="0dp" android:layout_height="44dp"
+                android:layout_weight="1"
+                android:src="@drawable/ic_skip_previous"
+                android:background="@drawable/bg_ctrl_button"
+                android:padding="11dp" android:contentDescription="Previous" />
+
+            <!-- Play/Pause -->
+            <ImageButton android:id="@+id/btnPlayPause"
+                android:layout_width="0dp" android:layout_height="58dp"
+                android:layout_weight="1.4"
+                android:src="@drawable/ic_play"
+                android:background="@drawable/bg_ctrl_button_play"
+                android:padding="14dp" android:contentDescription="Play Pause" />
+
+            <!-- Next -->
+            <ImageButton android:id="@+id/btnNext"
+                android:layout_width="0dp" android:layout_height="44dp"
+                android:layout_weight="1"
+                android:src="@drawable/ic_skip_next"
+                android:background="@drawable/bg_ctrl_button"
+                android:padding="11dp" android:contentDescription="Next" />
+
+            <!-- Repeat -->
+            <FrameLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center">
+                <ImageButton android:id="@+id/btnRepeat"
+                    android:layout_width="44dp" android:layout_height="44dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_repeat"
+                    android:background="@drawable/bg_ctrl_button"
+                    android:alpha="0.4" android:padding="11dp"
+                    android:contentDescription="Repeat" />
+                <View android:id="@+id/dotRepeat"
+                    android:layout_width="4dp" android:layout_height="4dp"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:layout_marginBottom="-5dp"
+                    android:background="@drawable/bg_dot_accent"
+                    android:visibility="gone" />
+            </FrameLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+
+</FrameLayout>

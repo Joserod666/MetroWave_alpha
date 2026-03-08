@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:paddingHorizontal="3dp">
+
+    <TextView android:id="@+id/tvDb"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#70FFFFFF" android:textSize="9sp"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginBottom="4dp" />
+
+    <SeekBar android:id="@+id/seekBand"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:rotation="270"
+        android:progressDrawable="@drawable/seekbar_eq_progress"
+        android:thumb="@drawable/seekbar_eq_thumb"
+        android:splitTrack="false" />
+
+    <TextView android:id="@+id/tvFreq"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#40FFFFFF" android:textSize="9sp"
+        android:fontFamily="sans-serif-condensed"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>

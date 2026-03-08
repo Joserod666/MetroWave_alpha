@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_deep">
+
+    <ImageView android:id="@+id/ivAlbumBackground"
+        android:layout_width="match_parent" android:layout_height="320dp"
+        android:scaleType="centerCrop" android:contentDescription="@null" />
+
+    <View android:layout_width="match_parent" android:layout_height="320dp"
+        android:background="@drawable/bg_detail_hero_fade" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingHorizontal="16dp" android:paddingTop="44dp" android:paddingBottom="8dp">
+            <ImageButton android:id="@+id/btnBack"
+                android:layout_width="36dp" android:layout_height="36dp"
+                android:src="@drawable/ic_back"
+                android:background="@drawable/bg_ctrl_button"
+                android:padding="8dp" android:contentDescription="Back"
+                android:layout_marginEnd="12dp" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/tvAlbumTitle"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="26sp"
+                    android:fontFamily="sans-serif-condensed-light"
+                    android:maxLines="1" android:ellipsize="end" />
+                <TextView android:id="@+id/tvAlbumArtist"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="#60FFFFFF" android:textSize="13sp"
+                    android:fontFamily="sans-serif-light"
+                    android:maxLines="1" android:ellipsize="end" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Album cover (center) -->
+        <ImageView android:id="@+id/ivAlbumCover"
+            android:layout_width="150dp" android:layout_height="150dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="60dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_album_thumb"
+            android:contentDescription="@null" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingHorizontal="16dp" android:layout_marginTop="12dp">
+            <TextView android:id="@+id/tvSongCount"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="#60FFFFFF" android:textSize="11sp"
+                android:fontFamily="sans-serif-light" />
+            <Button android:id="@+id/btnPlayAll"
+                android:layout_width="wrap_content" android:layout_height="36dp"
+                android:text="Play All"
+                android:textSize="11sp" android:textColor="@color/text_primary"
+                android:background="@drawable/bg_btn_primary"
+                android:paddingHorizontal="16dp" />
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerSongs"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingBottom="72dp"
+            android:clipToPadding="false"
+            android:scrollbars="none" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_deep">
+
+    <!-- Global background image (blurred artist art) -->
+    <ImageView
+        android:id="@+id/ivGlobalBackground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:alpha="0.2"
+        android:contentDescription="@null" />
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="0dp" />
+
+    <!-- Detail fragment overlay -->
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <!-- MINI PLAYER -->
+    <FrameLayout
+        android:id="@+id/miniPlayerContainer"
+        android:layout_width="match_parent"
+        android:layout_height="66dp"
+        android:layout_gravity="bottom"
+        android:background="@drawable/bg_mini_player"
+        android:elevation="8dp"
+        android:visibility="gone">
+
+        <!-- Progress line at very top -->
+        <View
+            android:id="@+id/miniProgress"
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_gravity="top"
+            android:background="@color/accent_blue"
+            android:transformPivotX="0dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="14dp">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="12dp"
+                app:cardCornerRadius="4dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@android:color/transparent">
+                <ImageView
+                    android:id="@+id/miniAlbumArt"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Album Art"
+                    android:src="@drawable/ic_album_placeholder" />
+            </androidx.cardview.widget.CardView>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView android:id="@+id/miniTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-condensed"
+                    android:maxLines="1" android:ellipsize="end" />
+
+                <TextView android:id="@+id/miniArtist"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#70FFFFFF"
+                    android:textSize="11sp"
+                    android:fontFamily="sans-serif-light"
+                    android:maxLines="1" android:ellipsize="end" />
+            </LinearLayout>
+
+            <ImageButton android:id="@+id/miniBtnPrev"
+                android:layout_width="36dp" android:layout_height="36dp"
+                android:src="@drawable/ic_skip_previous"
+                android:background="@drawable/bg_ctrl_button"
+                android:padding="8dp" android:layout_marginEnd="6dp"
+                android:contentDescription="Previous" />
+
+            <ImageButton android:id="@+id/miniBtnPlayPause"
+                android:layout_width="44dp" android:layout_height="44dp"
+                android:src="@drawable/ic_play"
+                android:background="@drawable/bg_ctrl_button_play"
+                android:padding="10dp" android:layout_marginEnd="6dp"
+                android:contentDescription="Play" />
+
+            <ImageButton android:id="@+id/miniBtnNext"
+                android:layout_width="36dp" android:layout_height="36dp"
+                android:src="@drawable/ic_skip_next"
+                android:background="@drawable/bg_ctrl_button"
+                android:padding="8dp"
+                android:contentDescription="Next" />
+        </LinearLayout>
+    </FrameLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

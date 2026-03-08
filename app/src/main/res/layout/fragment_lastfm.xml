@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_deep">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="22dp"
+        android:paddingTop="48dp"
+        android:paddingBottom="12dp">
+
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <View android:layout_width="28dp" android:layout_height="28dp"
+                android:background="@drawable/bg_lastfm_logo"
+                android:layout_marginEnd="10dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="last.fm"
+                android:textColor="@color/text_primary" android:textSize="42sp"
+                android:fontFamily="sans-serif-condensed-light" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/tvStatus"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="not connected"
+            android:textColor="#40FFFFFF" android:textSize="10sp"
+            android:letterSpacing="0.15" android:fontFamily="sans-serif-light"
+            android:layout_marginTop="2dp" android:layout_marginBottom="12dp" />
+
+        <!-- Now Scrobbling -->
+        <TextView android:id="@+id/tvNowScrobbling"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge_scrobble"
+            android:paddingHorizontal="10dp" android:paddingVertical="6dp"
+            android:textColor="#FF4DA8FF" android:textSize="11sp"
+            android:fontFamily="sans-serif-condensed"
+            android:layout_marginBottom="14dp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- LOGIN form -->
+    <LinearLayout android:id="@+id/layoutLogin"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="22dp">
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Username" android:layout_marginBottom="12dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etUsername"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="@color/text_primary" android:inputType="text" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Password" android:layout_marginBottom="16dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="@color/text_primary" android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button android:id="@+id/btnLogin"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:text="connect"
+            android:textSize="12sp" android:letterSpacing="0.12"
+            android:background="@drawable/bg_btn_primary"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif-condensed" />
+    </LinearLayout>
+
+    <!-- CONNECTED view -->
+    <LinearLayout android:id="@+id/layoutConnected"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="22dp"
+        android:visibility="gone">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="14dp">
+            <TextView android:id="@+id/tvUsername"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/text_primary" android:textSize="22sp"
+                android:fontFamily="sans-serif-condensed-light" />
+            <Button android:id="@+id/btnLogout"
+                android:layout_width="wrap_content" android:layout_height="32dp"
+                android:text="disconnect"
+                android:textSize="10sp"
+                android:background="@drawable/bg_badge_scrobble"
+                android:textColor="#4DA8FF"
+                android:paddingHorizontal="12dp" />
+        </LinearLayout>
+
+        <!-- Stats row (scrobbles / artists) -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="18dp">
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:background="@drawable/bg_ctrl_button"
+                android:paddingVertical="12dp" android:gravity="center"
+                android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/tvScrobbles"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="–"
+                    android:textColor="@color/text_primary" android:textSize="28sp"
+                    android:fontFamily="sans-serif-condensed-light" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="scrobbles"
+                    android:textColor="#35FFFFFF" android:textSize="9sp"
+                    android:letterSpacing="0.2" android:fontFamily="sans-serif-light" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:background="@drawable/bg_ctrl_button"
+                android:paddingVertical="12dp" android:gravity="center">
+                <TextView android:id="@+id/tvArtistsCount"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="–"
+                    android:textColor="@color/text_primary" android:textSize="28sp"
+                    android:fontFamily="sans-serif-condensed-light" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="artists"
+                    android:textColor="#35FFFFFF" android:textSize="9sp"
+                    android:letterSpacing="0.2" android:fontFamily="sans-serif-light" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="recent scrobbles"
+            android:textColor="#25FFFFFF" android:textSize="10sp"
+            android:letterSpacing="0.25" android:textAllCaps="true"
+            android:fontFamily="sans-serif-light"
+            android:layout_marginBottom="4dp" />
+    </LinearLayout>
+
+    <!-- Scrobbles list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerScrobbles"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingBottom="72dp"
+        android:clipToPadding="false"
+        android:scrollbars="none" />
+
+</LinearLayout>

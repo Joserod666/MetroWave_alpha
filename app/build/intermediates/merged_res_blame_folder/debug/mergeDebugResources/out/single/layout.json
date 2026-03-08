@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\fragment_albums.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_albums.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\item_scrobble.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\item_scrobble.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\item_artist.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\item_artist.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\fragment_artist_detail.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_artist_detail.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\activity_splash.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\fragment_lastfm.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_lastfm.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\fragment_equalizer.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_equalizer.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\widget_metrowave.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\widget_metrowave.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\fragment_songs.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_songs.xml"
+    },
+    {
+        "merged": "com.metrowave.app-mergeDebugResources-65:/layout/activity_main.xml",
+        "source": "com.metrowave.app-main-68:/layout/activity_main.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\fragment_artists.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_artists.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\activity_main.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\item_song.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\item_song.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\item_eq_band.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\item_eq_band.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\fragment_album_detail.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_album_detail.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\item_album.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\item_album.xml"
+    },
+    {
+        "merged": "E:\\daemon\\8.6\\com.metrowave.app-mergeDebugResources-65:\\layout\\fragment_now_playing.xml",
+        "source": "E:\\daemon\\8.6\\com.metrowave.app-main-68:\\layout\\fragment_now_playing.xml"
+    }
+]

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_deep">
+
+    <!-- Background artist image (blurred) -->
+    <ImageView android:id="@+id/ivArtistBackground"
+        android:layout_width="match_parent"
+        android:layout_height="320dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null" />
+
+    <!-- Gradient: fade image into bg_deep -->
+    <View android:layout_width="match_parent" android:layout_height="320dp"
+        android:background="@drawable/bg_detail_hero_fade" />
+
+    <!-- Content -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Back + header row -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingHorizontal="16dp" android:paddingTop="44dp"
+            android:paddingBottom="8dp">
+            <ImageButton android:id="@+id/btnBack"
+                android:layout_width="36dp" android:layout_height="36dp"
+                android:src="@drawable/ic_back"
+                android:background="@drawable/bg_ctrl_button"
+                android:padding="8dp" android:contentDescription="Back"
+                android:layout_marginEnd="12dp" />
+            <TextView android:id="@+id/tvArtistName"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/text_primary" android:textSize="30sp"
+                android:fontFamily="sans-serif-condensed-light"
+                android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+
+        <!-- Stats + Play All -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingHorizontal="16dp" android:layout_marginTop="180dp">
+            <TextView android:id="@+id/tvSongCount"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="#60FFFFFF" android:textSize="11sp"
+                android:fontFamily="sans-serif-light" />
+            <Button android:id="@+id/btnPlayAll"
+                android:layout_width="wrap_content" android:layout_height="36dp"
+                android:text="Play All"
+                android:textSize="11sp" android:textColor="@color/text_primary"
+                android:background="@drawable/bg_btn_primary"
+                android:paddingHorizontal="16dp" />
+        </LinearLayout>
+
+        <!-- Songs list -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerSongs"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingBottom="72dp"
+            android:clipToPadding="false"
+            android:scrollbars="none" />
+
+    </LinearLayout>
+</FrameLayout>
